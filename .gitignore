@@ -1,0 +1,21 @@
+# Ignore all folders
+*/
+
+# Allow root files
+!*/
+
+# Allow specific folder
+!ocr_core/
+
+# Allow files inside ocr_core
+!ocr_core/**
+
+# Allow individual files everywhere
+!*.py
+!*.txt
+!*.md
+!*.json
+
+ocr_env/
+__pycache__/
+*.pyc

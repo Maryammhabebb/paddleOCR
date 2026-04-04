@@ -1,0 +1,107 @@
+{
+  "metadata": {
+    "threshold": 0.9,
+    "total_results": 74,
+    "high_confidence_results": 18
+  },
+  "documents": [
+    {
+      "path": "adib_documents/511.jpg",
+      "total_blocks": 74,
+      "high_confidence_blocks": 18,
+      "text_blocks": [
+        {
+          "text": "٢٠٢٥",
+          "confidence": 0.943,
+          "language": "ar"
+        },
+        {
+          "text": "قرار",
+          "confidence": 0.951,
+          "language": "ar"
+        },
+        {
+          "text": "وزير السياحة والأثار",
+          "confidence": 0.939,
+          "language": "ar"
+        },
+        {
+          "text": "وزير السياحة والأثار",
+          "confidence": 0.98,
+          "language": "ar"
+        },
+        {
+          "text": "بعد الاطلاع على قاتون المنشأت الفندقية والسياحية الصادر بالقاتون رقم ٨ لمسنة ٢٠٢٢",
+          "confidence": 0.909,
+          "language": "ar"
+        },
+        {
+          "text": "وعلى قرار رنيس الجمهورية رقم ٢٥٨ لسنة ٢٠٢٤ بتشكيل الحكومة،؛",
+          "confidence": 0.904,
+          "language": "ar"
+        },
+        {
+          "text": "وبعد اخذ رأي الاتحاد المصري للغرف السياحية؛",
+          "confidence": 0.98,
+          "language": "ar"
+        },
+        {
+          "text": "قرر",
+          "confidence": 0.92,
+          "language": "ar"
+        },
+        {
+          "text": "المادة الأولى",
+          "confidence": 0.925,
+          "language": "ar"
+        },
+        {
+          "text": "في تطبيق أحكام هذاالقرار يقصد بوحدات شقق الأجازات  اكل وحدة مكونة من غرفة",
+          "confidence": 0.922,
+          "language": "ar"
+        },
+        {
+          "text": "واحدة على الأقل اجناحلفيلا تقع في مبنى مستقل أو جزء من مبنى، ويتوافر فيها بعض الخدمات الأساسية مثل",
+          "confidence": 0.923,
+          "language": "ar"
+        },
+        {
+          "text": "خدمة الإشراف الداخليوتعد لاستقبال المصريين أو الأجانب",
+          "confidence": 0.925,
+          "language": "ar"
+        },
+        {
+          "text": "يشترط أن تكون شقق الأجازات  ا في منطقة سياحية أو داخل تجمع سكني مميز",
+          "confidence": 0.92,
+          "language": "ar"
+        },
+        {
+          "text": "المادة الثالثة",
+          "confidence": 0.963,
+          "language": "ar"
+        },
+        {
+          "text": "يشترط للترخيص بوحدات شقق الأجازات  لا استيفاء المستندات وتوافر الشروط والضوابط",
+          "confidence": 0.93,
+          "language": "ar"
+        },
+        {
+          "text": "وسداد الرسوم المرفقة بهذا القرار",
+          "confidence": 0.989,
+          "language": "ar"
+        },
+        {
+          "text": "المادة الرابعة",
+          "confidence": 0.986,
+          "language": "ar"
+        },
+        {
+          "text": "ينشر هذا القرار في الوقائع المصرية، ويعمل به من اليوم التالي لتاريخ نشره",
+          "confidence": 0.942,
+          "language": "ar"
+        }
+      ],
+      "method": "ocr"
+    }
+  ]
+}

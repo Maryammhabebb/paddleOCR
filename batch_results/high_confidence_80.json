@@ -1,0 +1,192 @@
+{
+  "metadata": {
+    "threshold": 0.8,
+    "total_results": 72,
+    "high_confidence_results": 35
+  },
+  "documents": [
+    {
+      "path": "adib_documents/511.jpg",
+      "total_blocks": 72,
+      "high_confidence_blocks": 35,
+      "text_blocks": [
+        {
+          "text": "الرقم",
+          "confidence": 0.92,
+          "language": "ar"
+        },
+        {
+          "text": "مرقات",
+          "confidence": 0.872,
+          "language": "ar"
+        },
+        {
+          "text": "٢٧ ٢٠٢٥",
+          "confidence": 0.828,
+          "language": "ar"
+        },
+        {
+          "text": "قرار",
+          "confidence": 0.958,
+          "language": "ar"
+        },
+        {
+          "text": "صادر",
+          "confidence": 0.957,
+          "language": "ar"
+        },
+        {
+          "text": "وزير السياحة والآثار",
+          "confidence": 0.94,
+          "language": "ar"
+        },
+        {
+          "text": "صادر بتاريخ ٢٠٢٥٣",
+          "confidence": 0.864,
+          "language": "ar"
+        },
+        {
+          "text": "بشان شروط وضوابط الترخيص بوحدات شق الأجازات ",
+          "confidence": 0.913,
+          "language": "ar"
+        },
+        {
+          "text": "وزير السياحة والآثار",
+          "confidence": 0.918,
+          "language": "ar"
+        },
+        {
+          "text": "بعد الاطلاع على قانون المنشأت الفندقية والسياحية الصادر بالقانون رقم ٨ لسنة ٤٢٠٢٢",
+          "confidence": 0.893,
+          "language": "ar"
+        },
+        {
+          "text": "وعلى قانون إنشاء الغرف السياحية وتنظيم اتحاد لها الصادر بالقانون رقم ٢٧ لسنة ٢٠٢٣؛",
+          "confidence": 0.934,
+          "language": "ar"
+        },
+        {
+          "text": "وعلى قرار رنيس الجمهورية رقم ٢٥٨ لسنة ٢٠٢٤ بتشكيل الحكومة،؛",
+          "confidence": 0.922,
+          "language": "ar"
+        },
+        {
+          "text": "وعلى كتب رئيس الإدارة المركزية للمنشأت الفندقية والمحال والأنشطة السياحية وأخرها الكتاب رقم ٣٩٥ بتاريخ",
+          "confidence": 0.934,
+          "language": "ar"
+        },
+        {
+          "text": "٢٠٢٥/١٣٢٦ ومرفقاته",
+          "confidence": 0.858,
+          "language": "ar"
+        },
+        {
+          "text": "وبعد اخذ رأي الاتحاد المصري للغرف السياحية؛",
+          "confidence": 0.967,
+          "language": "ar"
+        },
+        {
+          "text": "وعلى كتاب المستشار القانوني للوزير المؤرخ ٢٠٢٥/١٣/٦",
+          "confidence": 0.853,
+          "language": "ar"
+        },
+        {
+          "text": "قرر",
+          "confidence": 0.837,
+          "language": "ar"
+        },
+        {
+          "text": "المادة الأولى",
+          "confidence": 0.958,
+          "language": "ar"
+        },
+        {
+          "text": "في تطبيق أحكام هذا القرار يقصد بوحدات شقق الأجازات  ا كل وحدة مكونة من غرفة",
+          "confidence": 0.93,
+          "language": "ar"
+        },
+        {
+          "text": "واحدة على الأقل إجناح افيلا تقع في مبنى مستقل أو جزء من مبنى، ويتوافر فيها بعض الخدمات الأساسية مثل",
+          "confidence": 0.934,
+          "language": "ar"
+        },
+        {
+          "text": "خدمة الإشراف الداخليوتعد لاستقبال المصريين أو الأجانب",
+          "confidence": 0.923,
+          "language": "ar"
+        },
+        {
+          "text": "المادة الثاتية",
+          "confidence": 0.904,
+          "language": "ar"
+        },
+        {
+          "text": "يشترط أن تكون شقق الأجازات  في منطقة سياحية أو داخل تجمع سكني مميز",
+          "confidence": 0.903,
+          "language": "ar"
+        },
+        {
+          "text": "المادة الثالثة",
+          "confidence": 0.986,
+          "language": "ar"
+        },
+        {
+          "text": "يشترط للترخيص بوحدات شقق الأجازات استيفاء المستندات وتوافر الشروط والضوابط",
+          "confidence": 0.907,
+          "language": "ar"
+        },
+        {
+          "text": "وسداد الرسوم المرفقة بهذا القرار",
+          "confidence": 0.972,
+          "language": "ar"
+        },
+        {
+          "text": "المادة الرابعة",
+          "confidence": 0.989,
+          "language": "ar"
+        },
+        {
+          "text": "ينشر هذا القرار في الوقائع المصرية، ويعمل به من الوم التالي لتاريخ نشره",
+          "confidence": 0.948,
+          "language": "ar"
+        },
+        {
+          "text": "شريت",
+          "confidence": 0.895,
+          "language": "ar"
+        },
+        {
+          "text": "٤٢٢",
+          "confidence": 0.812,
+          "language": "ar"
+        },
+        {
+          "text": "(Holiday Home)",
+          "confidence": 0.904,
+          "language": "en"
+        },
+        {
+          "text": "(",
+          "confidence": 0.812,
+          "language": "en"
+        },
+        {
+          "text": "HolidayHome",
+          "confidence": 0.861,
+          "language": "en"
+        },
+        {
+          "text": "House Keeping",
+          "confidence": 0.855,
+          "language": "en"
+        },
+        {
+          "text": "Holiday Home",
+          "confidence": 0.845,
+          "language": "en"
+        }
+      ],
+      "method": "ocr"
+    }
+  ]
+}

@@ -1,0 +1,2709 @@
+{
+  "status": "success",
+  "document": {
+    "path": "/Users/maryamhabeb/Desktop/paddleOCR/samples/images/test_mix.jpg",
+    "processed_time_seconds": 63.09
+  },
+  "raw_ocr": {
+    "arabic_results": [
+      {
+        "text": "القتصلية العامة لجمهورية مصر العربية ملبورن",
+        "confidence": 0.937,
+        "bbox": [
+          [
+            214,
+            68
+          ],
+          [
+            522,
+            66
+          ],
+          [
+            523,
+            89
+          ],
+          [
+            214,
+            90
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Consulate General of the Arab Republic of Egypt - Melbourne",
+        "confidence": 0.987,
+        "bbox": [
+          [
+            164,
+            87
+          ],
+          [
+            571,
+            88
+          ],
+          [
+            571,
+            109
+          ],
+          [
+            164,
+            108
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "VIC, WA, SA & TAS.",
+        "confidence": 0.985,
+        "bbox": [
+          [
+            302,
+            106
+          ],
+          [
+            432,
+            106
+          ],
+          [
+            432,
+            123
+          ],
+          [
+            302,
+            123
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "خطوات تقديم التصديقات كلا من شهادة ميلاد، شهادة زواج، شهادة تغيير الإسمالإسم العائلي",
+        "confidence": 0.959,
+        "bbox": [
+          [
+            75,
+            160
+          ],
+          [
+            735,
+            157
+          ],
+          [
+            735,
+            184
+          ],
+          [
+            75,
+            187
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "(For Birth, and Marriage Change name, and Death certificates ONLY).hة فقlفg دةlشه",
+        "confidence": 0.929,
+        "bbox": [
+          [
+            77,
+            190
+          ],
+          [
+            734,
+            184
+          ],
+          [
+            734,
+            207
+          ],
+          [
+            77,
+            213
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "إجراءاتا وات الصقالاة  ص الشااي والتوقجة ص العبية",
+        "confidence": 0.621,
+        "bbox": [
+          [
+            44,
+            218
+          ],
+          [
+            727,
+            214
+          ],
+          [
+            727,
+            245
+          ],
+          [
+            45,
+            249
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "أولأ تقديم الخدمة بالحضور شخصياً الى مقر القتصلية العامة",
+        "confidence": 0.922,
+        "bbox": [
+          [
+            310,
+            252
+          ],
+          [
+            702,
+            252
+          ],
+          [
+            702,
+            276
+          ],
+          [
+            310,
+            276
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "تعتمدالقصليةاعامةاتم تصديق",
+        "confidence": 0.726,
+        "bbox": [
+          [
+            265,
+            280
+          ],
+          [
+            728,
+            275
+          ],
+          [
+            728,
+            299
+          ],
+          [
+            265,
+            304
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "نوزارة الخارجي الاسترالية،ولاتعتد بالتصديق اا",
+        "confidence": 0.773,
+        "bbox": [
+          [
+            213,
+            305
+          ],
+          [
+            702,
+            302
+          ],
+          [
+            702,
+            325
+          ],
+          [
+            213,
+            329
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية",
+        "confidence": 0.957,
+        "bbox": [
+          [
+            293,
+            330
+          ],
+          [
+            726,
+            330
+          ],
+          [
+            726,
+            353
+          ],
+          [
+            293,
+            353
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "الدخول على الموقع الالكتروني لوزارة الخارجية الأسترالية هو",
+        "confidence": 0.844,
+        "bbox": [
+          [
+            231,
+            362
+          ],
+          [
+            727,
+            359
+          ],
+          [
+            727,
+            383
+          ],
+          [
+            231,
+            386
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Our Servicsختار",
+        "confidence": 0.765,
+        "bbox": [
+          [
+            541,
+            381
+          ],
+          [
+            727,
+            379
+          ],
+          [
+            727,
+            400
+          ],
+          [
+            541,
+            402
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "الضغط عليa vا",
+        "confidence": 0.773,
+        "bbox": [
+          [
+            495,
+            399
+          ],
+          [
+            726,
+            397
+          ],
+          [
+            726,
+            418
+          ],
+          [
+            495,
+            420
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Legaliing  Document  Australiaط علىiالض",
+        "confidence": 0.811,
+        "bbox": [
+          [
+            356,
+            419
+          ],
+          [
+            726,
+            414
+          ],
+          [
+            726,
+            437
+          ],
+          [
+            356,
+            442
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Book an appointmentختيار",
+        "confidence": 0.936,
+        "bbox": [
+          [
+            490,
+            438
+          ],
+          [
+            725,
+            434
+          ],
+          [
+            725,
+            454
+          ],
+          [
+            490,
+            459
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "ومن ثم الحضور أمام القنصلية للتصديق عليه المستند من القنصلية العامة بقيمة ١مائة",
+        "confidence": 0.909,
+        "bbox": [
+          [
+            19,
+            455
+          ],
+          [
+            729,
+            455
+          ],
+          [
+            729,
+            481
+          ],
+          [
+            19,
+            481
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "خمسة دولار أسترالى فقط، كما يمكن أن تقوم القنصلية العامة بترجمة ذات الوثيقة وتصديقها",
+        "confidence": 0.928,
+        "bbox": [
+          [
+            48,
+            481
+          ],
+          [
+            703,
+            477
+          ],
+          [
+            704,
+            502
+          ],
+          [
+            49,
+            506
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "=المدة الزمنية لإنهاء الخدمة في ذات اليوم",
+        "confidence": 0.856,
+        "bbox": [
+          [
+            429,
+            504
+          ],
+          [
+            725,
+            502
+          ],
+          [
+            725,
+            526
+          ],
+          [
+            430,
+            528
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "الرسوم المطلوبة  القيمة ١مائة وخمسة دولار أستراليفقط",
+        "confidence": 0.912,
+        "bbox": [
+          [
+            269,
+            528
+          ],
+          [
+            712,
+            528
+          ],
+          [
+            712,
+            551
+          ],
+          [
+            269,
+            551
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "في حالة الحضور للقنصلية العامة يتم الدفع بالكارت البنكي أونقدأ",
+        "confidence": 0.908,
+        "bbox": [
+          [
+            290,
+            551
+          ],
+          [
+            705,
+            551
+          ],
+          [
+            705,
+            574
+          ],
+          [
+            290,
+            574
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "ثاتيأً  في حالة تقديم التصديق للقنصلية العامة بارساله بالبريد",
+        "confidence": 0.903,
+        "bbox": [
+          [
+            310,
+            575
+          ],
+          [
+            702,
+            575
+          ],
+          [
+            702,
+            597
+          ],
+          [
+            310,
+            597
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "-خطوات حجز موعد مع وزارة الخارجية الأسترالية",
+        "confidence": 0.94,
+        "bbox": [
+          [
+            382,
+            599
+          ],
+          [
+            726,
+            601
+          ],
+          [
+            726,
+            624
+          ],
+          [
+            382,
+            622
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "عمدالقتصليةالعامةاتم صديق",
+        "confidence": 0.719,
+        "bbox": [
+          [
+            315,
+            627
+          ],
+          [
+            714,
+            627
+          ],
+          [
+            714,
+            647
+          ],
+          [
+            315,
+            647
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "-",
+        "confidence": 0.703,
+        "bbox": [
+          [
+            711,
+            634
+          ],
+          [
+            722,
+            634
+          ],
+          [
+            722,
+            643
+          ],
+          [
+            711,
+            643
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "ارة الارجي الاسرا، واتعدالتصديق ا",
+        "confidence": 0.583,
+        "bbox": [
+          [
+            283,
+            650
+          ],
+          [
+            705,
+            650
+          ],
+          [
+            705,
+            673
+          ],
+          [
+            283,
+            673
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية",
+        "confidence": 0.914,
+        "bbox": [
+          [
+            349,
+            672
+          ],
+          [
+            728,
+            674
+          ],
+          [
+            728,
+            697
+          ],
+          [
+            349,
+            695
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "الدخول علي الموقع الالكترونيلوزارة الخارجية الأسترالية هوا",
+        "confidence": 0.88,
+        "bbox": [
+          [
+            234,
+            703
+          ],
+          [
+            727,
+            703
+          ],
+          [
+            727,
+            722
+          ],
+          [
+            234,
+            722
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Our Servicesختیار-",
+        "confidence": 0.862,
+        "bbox": [
+          [
+            543,
+            723
+          ],
+          [
+            727,
+            723
+          ],
+          [
+            727,
+            740
+          ],
+          [
+            543,
+            740
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "الضغط عليa ervا",
+        "confidence": 0.69,
+        "bbox": [
+          [
+            494,
+            738
+          ],
+          [
+            728,
+            739
+          ],
+          [
+            728,
+            760
+          ],
+          [
+            494,
+            759
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Legalizing  Document  Australiaط عليi٤الض",
+        "confidence": 0.822,
+        "bbox": [
+          [
+            357,
+            756
+          ],
+          [
+            727,
+            758
+          ],
+          [
+            727,
+            779
+          ],
+          [
+            357,
+            777
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Book an appointmentختيار",
+        "confidence": 0.965,
+        "bbox": [
+          [
+            489,
+            776
+          ],
+          [
+            727,
+            778
+          ],
+          [
+            727,
+            798
+          ],
+          [
+            489,
+            796
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "ومن ثم إرسال المستند الذي تم تصديقه من قبل وزارة الخارجية الأسترالية للقنصلية للتصديق عليه المستند من",
+        "confidence": 0.935,
+        "bbox": [
+          [
+            18,
+            792
+          ],
+          [
+            729,
+            798
+          ],
+          [
+            729,
+            825
+          ],
+          [
+            18,
+            819
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "ا ل ي Eيي    ع   يل ع يا و  ودي ي ويد    ي   ة  ة  ييي ي ل مي ي",
+        "confidence": 0.481,
+        "bbox": [
+          [
+            29,
+            817
+          ],
+          [
+            705,
+            820
+          ],
+          [
+            705,
+            843
+          ],
+          [
+            29,
+            840
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "ذات الوثيقة وتصديقها",
+        "confidence": 0.954,
+        "bbox": [
+          [
+            556,
+            843
+          ],
+          [
+            704,
+            843
+          ],
+          [
+            704,
+            863
+          ],
+          [
+            556,
+            863
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "-القيمة ١مانة وخمسة دولار أسترالي فقط ، يتم الدفع من خلال أمرفقط بام",
+        "confidence": 0.841,
+        "bbox": [
+          [
+            30,
+            860
+          ],
+          [
+            728,
+            861
+          ],
+          [
+            728,
+            888
+          ],
+          [
+            30,
+            887
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "على أحد العنوانين التاليين",
+        "confidence": 0.766,
+        "bbox": [
+          [
+            184,
+            884
+          ],
+          [
+            703,
+            889
+          ],
+          [
+            702,
+            913
+          ],
+          [
+            184,
+            908
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Postal address: Level 6, 50 Market Street Melbourne VIC 3000",
+        "confidence": 0.99,
+        "bbox": [
+          [
+            43,
+            910
+          ],
+          [
+            485,
+            909
+          ],
+          [
+            485,
+            930
+          ],
+          [
+            43,
+            931
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Postal address: PO BOX 583 Collins St, West Melbourne, VIC 8007",
+        "confidence": 0.987,
+        "bbox": [
+          [
+            42,
+            934
+          ],
+          [
+            520,
+            932
+          ],
+          [
+            521,
+            952
+          ],
+          [
+            42,
+            954
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "يجب إرسال ظرف مدفوع مسبقا مدون عليه عوان صاحب الشان حتى يتسنى للقنصلية العامة إعادة المستند بعد التصديق",
+        "confidence": 0.906,
+        "bbox": [
+          [
+            50,
+            955
+          ],
+          [
+            705,
+            955
+          ],
+          [
+            705,
+            978
+          ],
+          [
+            50,
+            978
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "A MUST provide: a prepaid self- addressed Postal envelope for return the documents. If sent by",
+        "confidence": 0.984,
+        "bbox": [
+          [
+            28,
+            976
+          ],
+          [
+            725,
+            975
+          ],
+          [
+            725,
+            998
+          ],
+          [
+            28,
+            999
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      },
+      {
+        "text": "Mail (Post).",
+        "confidence": 0.954,
+        "bbox": [
+          [
+            31,
+            996
+          ],
+          [
+            121,
+            993
+          ],
+          [
+            122,
+            1014
+          ],
+          [
+            31,
+            1016
+          ]
+        ],
+        "language": "ar",
+        "is_arabic": true
+      }
+    ],
+    "english_results": [
+      {
+        "text": "Consulate General of the Arab Republic of Egypt - Melbourne",
+        "confidence": 0.972,
+        "bbox": [
+          [
+            164,
+            87
+          ],
+          [
+            571,
+            88
+          ],
+          [
+            571,
+            109
+          ],
+          [
+            164,
+            108
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "VIC, WA, SA & TAS.",
+        "confidence": 0.973,
+        "bbox": [
+          [
+            302,
+            106
+          ],
+          [
+            432,
+            106
+          ],
+          [
+            432,
+            123
+          ],
+          [
+            302,
+            123
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "55",
+        "confidence": 0.409,
+        "bbox": [
+          [
+            75,
+            160
+          ],
+          [
+            735,
+            157
+          ],
+          [
+            735,
+            184
+          ],
+          [
+            75,
+            187
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "(For Birth, and Marriage Change name, and Death certificates ONLY). 5",
+        "confidence": 0.961,
+        "bbox": [
+          [
+            77,
+            190
+          ],
+          [
+            734,
+            184
+          ],
+          [
+            734,
+            207
+          ],
+          [
+            77,
+            213
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "  ",
+        "confidence": 0.472,
+        "bbox": [
+          [
+            44,
+            218
+          ],
+          [
+            727,
+            214
+          ],
+          [
+            727,
+            245
+          ],
+          [
+            45,
+            249
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": ":",
+        "confidence": 0.517,
+        "bbox": [
+          [
+            310,
+            252
+          ],
+          [
+            702,
+            252
+          ],
+          [
+            702,
+            276
+          ],
+          [
+            310,
+            276
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "AUTHINTECATION STAMP",
+        "confidence": 0.956,
+        "bbox": [
+          [
+            265,
+            280
+          ],
+          [
+            728,
+            275
+          ],
+          [
+            728,
+            299
+          ],
+          [
+            265,
+            304
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "ApotillDFAT",
+        "confidence": 0.748,
+        "bbox": [
+          [
+            213,
+            305
+          ],
+          [
+            702,
+            302
+          ],
+          [
+            702,
+            325
+          ],
+          [
+            213,
+            329
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": " -",
+        "confidence": 0.602,
+        "bbox": [
+          [
+            293,
+            330
+          ],
+          [
+            726,
+            330
+          ],
+          [
+            726,
+            353
+          ],
+          [
+            293,
+            353
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Smart Traveller",
+        "confidence": 0.878,
+        "bbox": [
+          [
+            231,
+            362
+          ],
+          [
+            727,
+            359
+          ],
+          [
+            727,
+            383
+          ],
+          [
+            231,
+            386
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Our Services  ",
+        "confidence": 0.957,
+        "bbox": [
+          [
+            541,
+            381
+          ],
+          [
+            727,
+            379
+          ],
+          [
+            727,
+            400
+          ],
+          [
+            541,
+            402
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Notarial Services",
+        "confidence": 0.988,
+        "bbox": [
+          [
+            495,
+            399
+          ],
+          [
+            726,
+            397
+          ],
+          [
+            726,
+            418
+          ],
+          [
+            495,
+            420
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Legalizing a Document in Australia h",
+        "confidence": 0.942,
+        "bbox": [
+          [
+            356,
+            419
+          ],
+          [
+            726,
+            414
+          ],
+          [
+            726,
+            437
+          ],
+          [
+            356,
+            442
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Book an appointment",
+        "confidence": 0.975,
+        "bbox": [
+          [
+            490,
+            438
+          ],
+          [
+            725,
+            434
+          ],
+          [
+            725,
+            454
+          ],
+          [
+            490,
+            459
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "$0",
+        "confidence": 0.638,
+        "bbox": [
+          [
+            19,
+            455
+          ],
+          [
+            729,
+            455
+          ],
+          [
+            729,
+            481
+          ],
+          [
+            19,
+            481
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "-",
+        "confidence": 0.664,
+        "bbox": [
+          [
+            429,
+            504
+          ],
+          [
+            725,
+            502
+          ],
+          [
+            725,
+            526
+          ],
+          [
+            430,
+            528
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "$0:",
+        "confidence": 0.722,
+        "bbox": [
+          [
+            269,
+            528
+          ],
+          [
+            712,
+            528
+          ],
+          [
+            712,
+            551
+          ],
+          [
+            269,
+            551
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "  ",
+        "confidence": 0.56,
+        "bbox": [
+          [
+            290,
+            551
+          ],
+          [
+            705,
+            551
+          ],
+          [
+            705,
+            574
+          ],
+          [
+            290,
+            574
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "-",
+        "confidence": 0.668,
+        "bbox": [
+          [
+            382,
+            599
+          ],
+          [
+            726,
+            601
+          ],
+          [
+            726,
+            624
+          ],
+          [
+            382,
+            622
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "AUTHINTECATIONSTAMP",
+        "confidence": 0.984,
+        "bbox": [
+          [
+            315,
+            627
+          ],
+          [
+            714,
+            627
+          ],
+          [
+            714,
+            647
+          ],
+          [
+            315,
+            647
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "-",
+        "confidence": 0.978,
+        "bbox": [
+          [
+            711,
+            634
+          ],
+          [
+            722,
+            634
+          ],
+          [
+            722,
+            643
+          ],
+          [
+            711,
+            643
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "ApostilleDFAT",
+        "confidence": 0.867,
+        "bbox": [
+          [
+            283,
+            650
+          ],
+          [
+            705,
+            650
+          ],
+          [
+            705,
+            673
+          ],
+          [
+            283,
+            673
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "5 -",
+        "confidence": 0.523,
+        "bbox": [
+          [
+            349,
+            672
+          ],
+          [
+            728,
+            674
+          ],
+          [
+            728,
+            697
+          ],
+          [
+            349,
+            695
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "SmartTravelle",
+        "confidence": 0.798,
+        "bbox": [
+          [
+            234,
+            703
+          ],
+          [
+            727,
+            703
+          ],
+          [
+            727,
+            722
+          ],
+          [
+            234,
+            722
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Our Services ",
+        "confidence": 0.951,
+        "bbox": [
+          [
+            543,
+            723
+          ],
+          [
+            727,
+            723
+          ],
+          [
+            727,
+            740
+          ],
+          [
+            543,
+            740
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Notarial Services",
+        "confidence": 0.992,
+        "bbox": [
+          [
+            494,
+            738
+          ],
+          [
+            728,
+            739
+          ],
+          [
+            728,
+            760
+          ],
+          [
+            494,
+            759
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Legalizing a Document in Australia h",
+        "confidence": 0.964,
+        "bbox": [
+          [
+            357,
+            756
+          ],
+          [
+            727,
+            758
+          ],
+          [
+            727,
+            779
+          ],
+          [
+            357,
+            777
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Book an appointment",
+        "confidence": 0.992,
+        "bbox": [
+          [
+            489,
+            776
+          ],
+          [
+            727,
+            778
+          ],
+          [
+            727,
+            798
+          ],
+          [
+            489,
+            796
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "   5 ",
+        "confidence": 0.571,
+        "bbox": [
+          [
+            18,
+            792
+          ],
+          [
+            729,
+            798
+          ],
+          [
+            729,
+            825
+          ],
+          [
+            18,
+            819
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "0$15",
+        "confidence": 0.486,
+        "bbox": [
+          [
+            29,
+            817
+          ],
+          [
+            705,
+            820
+          ],
+          [
+            705,
+            843
+          ],
+          [
+            29,
+            840
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "4",
+        "confidence": 0.503,
+        "bbox": [
+          [
+            556,
+            843
+          ],
+          [
+            704,
+            843
+          ],
+          [
+            704,
+            863
+          ],
+          [
+            556,
+            863
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Money Order$",
+        "confidence": 0.735,
+        "bbox": [
+          [
+            30,
+            860
+          ],
+          [
+            728,
+            861
+          ],
+          [
+            728,
+            888
+          ],
+          [
+            30,
+            887
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "General Consulate f Egypt in Melbourne",
+        "confidence": 0.94,
+        "bbox": [
+          [
+            184,
+            884
+          ],
+          [
+            703,
+            889
+          ],
+          [
+            702,
+            913
+          ],
+          [
+            184,
+            908
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Postal address: Level 6, 50 Market Street Melbourne VIC 3000",
+        "confidence": 0.993,
+        "bbox": [
+          [
+            43,
+            910
+          ],
+          [
+            485,
+            909
+          ],
+          [
+            485,
+            930
+          ],
+          [
+            43,
+            931
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Postal address: PO BOX 583 Collins St, West Melbourne, VIC 8007",
+        "confidence": 0.986,
+        "bbox": [
+          [
+            42,
+            934
+          ],
+          [
+            520,
+            932
+          ],
+          [
+            521,
+            952
+          ],
+          [
+            42,
+            954
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": " 5",
+        "confidence": 0.458,
+        "bbox": [
+          [
+            50,
+            955
+          ],
+          [
+            705,
+            955
+          ],
+          [
+            705,
+            978
+          ],
+          [
+            50,
+            978
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "A MUST provide: a prepaid self- addressed Postal envelope for return the documents. If sent by",
+        "confidence": 0.984,
+        "bbox": [
+          [
+            28,
+            976
+          ],
+          [
+            725,
+            975
+          ],
+          [
+            725,
+            998
+          ],
+          [
+            28,
+            999
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      },
+      {
+        "text": "Mail (Post).",
+        "confidence": 0.999,
+        "bbox": [
+          [
+            31,
+            996
+          ],
+          [
+            121,
+            993
+          ],
+          [
+            122,
+            1014
+          ],
+          [
+            31,
+            1016
+          ]
+        ],
+        "language": "en",
+        "is_arabic": false
+      }
+    ]
+  },
+  "processed": {
+    "valid_results": [
+      {
+        "original_text": "القتصلية العامة لجمهورية مصر العربية ملبورن",
+        "cleaned_text": "القتصلية العامة لجمهورية مصر العربية ملبورن",
+        "confidence": 0.9368834495544434,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Consulate General of the Arab Republic of Egypt - Melbourne",
+        "cleaned_text": "Consulate General of the Arab Republic of Egypt - Melboume",
+        "confidence": 0.9724555611610413,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "VIC, WA, SA & TAS.",
+        "cleaned_text": "VIC, WA, SA  TAS.",
+        "confidence": 0.9728258848190308,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "خطوات تقديم التصديقات كلا من شهادة ميلاد، شهادة زواج، شهادة تغيير الإسمالإسم العائلي",
+        "cleaned_text": "خطوات تقديم التصديقات كلا من شهادة ميلاد، شهادة زواج، شهادة تغيير الإسمالإسم العائلي",
+        "confidence": 0.9587948322296143,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "55",
+        "cleaned_text": "55",
+        "confidence": 0.40916502475738525,
+        "language": "en",
+        "is_valid": true,
+        "quality": "low",
+        "warnings": []
+      },
+      {
+        "original_text": "(For Birth, and Marriage Change name, and Death certificates ONLY).hة فقlفg دةlشه",
+        "cleaned_text": "For Birth, and Marriage Change name, and Death certificates ONLY.hة فقlفg دةlشه",
+        "confidence": 0.9291547536849976,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "(For Birth, and Marriage Change name, and Death certificates ONLY). 5",
+        "cleaned_text": "For Birth, and Marriage Change name, and Death certificates ONLY. 5",
+        "confidence": 0.9609411358833313,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "إجراءاتا وات الصقالاة  ص الشااي والتوقجة ص العبية",
+        "cleaned_text": "إجراءاتا وات الصقالاة ص الشااي والتوقجة ص العبية",
+        "confidence": 0.6208710074424744,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "أولأ تقديم الخدمة بالحضور شخصياً الى مقر القتصلية العامة",
+        "cleaned_text": "أولأ تقديم الخدمة بالحضور شخصيا الى مقر القتصلية العامة",
+        "confidence": 0.9216289520263672,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "تعتمدالقصليةاعامةاتم تصديق",
+        "cleaned_text": "تعتمدالقصليةاعامةاتم تصديق",
+        "confidence": 0.7262942790985107,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "AUTHINTECATION STAMP",
+        "cleaned_text": "AUTHINTECATION STAMP",
+        "confidence": 0.9564912915229797,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "نوزارة الخارجي الاسترالية،ولاتعتد بالتصديق اا",
+        "cleaned_text": "نوزارة الخارجي الاسترالية،ولاتعتد بالتصديق اا",
+        "confidence": 0.7726243138313293,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "ApotillDFAT",
+        "cleaned_text": "ApotillDFAT",
+        "confidence": 0.7479118704795837,
+        "language": "en",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية",
+        "cleaned_text": "يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية",
+        "confidence": 0.9572566747665405,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "الدخول على الموقع الالكتروني لوزارة الخارجية الأسترالية هو",
+        "cleaned_text": "الدخول على الموقع الالكتروني لوزارة الخارجية الأسترالية هو",
+        "confidence": 0.8437311053276062,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Smart Traveller",
+        "cleaned_text": "Smart Traveller",
+        "confidence": 0.8778712153434753,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Our Servicsختار",
+        "cleaned_text": "Our Servicsختار",
+        "confidence": 0.7646922469139099,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "Our Services  ",
+        "cleaned_text": "Our Services",
+        "confidence": 0.9571908116340637,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "الضغط عليa vا",
+        "cleaned_text": "الضغط عليa vا",
+        "confidence": 0.7727369070053101,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "Notarial Services",
+        "cleaned_text": "Notarial Services",
+        "confidence": 0.988085150718689,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Legaliing  Document  Australiaط علىiالض",
+        "cleaned_text": "Legaliing Document Australiaط علىiالض",
+        "confidence": 0.8105412721633911,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Legalizing a Document in Australia h",
+        "cleaned_text": "Legalizing a Document in Australia h",
+        "confidence": 0.9417586922645569,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Book an appointmentختيار",
+        "cleaned_text": "Book an appointmentختيار",
+        "confidence": 0.9359844326972961,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Book an appointment",
+        "cleaned_text": "Book an appointment",
+        "confidence": 0.9747128486633301,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "ومن ثم الحضور أمام القنصلية للتصديق عليه المستند من القنصلية العامة بقيمة ١مائة",
+        "cleaned_text": "ومن ثم الحضور أمام القنصلية للتصديق عليه المستند من القنصلية العامة بقيمة ١مائة",
+        "confidence": 0.9092657566070557,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "خمسة دولار أسترالى فقط، كما يمكن أن تقوم القنصلية العامة بترجمة ذات الوثيقة وتصديقها",
+        "cleaned_text": "خمسة دولار أسترالى فقط، كما يمكن أن تقوم القنصلية العامة بترجمة ذات الوثيقة وتصديقها",
+        "confidence": 0.9278595447540283,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "=المدة الزمنية لإنهاء الخدمة في ذات اليوم",
+        "cleaned_text": "المدة الزمنية لإنهاء الخدمة في ذات اليوم",
+        "confidence": 0.8563476204872131,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "الرسوم المطلوبة  القيمة ١مائة وخمسة دولار أستراليفقط",
+        "cleaned_text": "الرسوم المطلوبة القيمة ١مائة وخمسة دولار أستراليفقط",
+        "confidence": 0.9120779633522034,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "في حالة الحضور للقنصلية العامة يتم الدفع بالكارت البنكي أونقدأ",
+        "cleaned_text": "في حالة الحضور للقنصلية العامة يتم الدفع بالكارت البنكي أونقدأ",
+        "confidence": 0.9082775712013245,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "ثاتيأً  في حالة تقديم التصديق للقنصلية العامة بارساله بالبريد",
+        "cleaned_text": "ثاتيأ في حالة تقديم التصديق للقنصلية العامة بارساله بالبريد",
+        "confidence": 0.9028137922286987,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "-خطوات حجز موعد مع وزارة الخارجية الأسترالية",
+        "cleaned_text": "-خطوات حجز موعد مع وزارة الخارجية الأسترالية",
+        "confidence": 0.9396762847900391,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "عمدالقتصليةالعامةاتم صديق",
+        "cleaned_text": "عمدالقتصليةالعامةاتم صديق",
+        "confidence": 0.7187557220458984,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "AUTHINTECATIONSTAMP",
+        "cleaned_text": "AUTHINTECATIONSTAMP",
+        "confidence": 0.983750581741333,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "ارة الارجي الاسرا، واتعدالتصديق ا",
+        "cleaned_text": "ارة الارجي الاسرا، واتعدالتصديق ا",
+        "confidence": 0.5831822156906128,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "ApostilleDFAT",
+        "cleaned_text": "ApostilleDFAT",
+        "confidence": 0.8674166202545166,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية",
+        "cleaned_text": "يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية",
+        "confidence": 0.9141474962234497,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "5 -",
+        "cleaned_text": "5 -",
+        "confidence": 0.52327561378479,
+        "language": "en",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": [
+          "Suspicious character patterns detected"
+        ]
+      },
+      {
+        "original_text": "الدخول علي الموقع الالكترونيلوزارة الخارجية الأسترالية هوا",
+        "cleaned_text": "الدخول علي الموقع الالكترونيلوزارة الخارجية الأسترالية هوا",
+        "confidence": 0.8797234892845154,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "SmartTravelle",
+        "cleaned_text": "SmartTravelle",
+        "confidence": 0.7979660630226135,
+        "language": "en",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "Our Servicesختیار-",
+        "cleaned_text": "Our Servicesختیار-",
+        "confidence": 0.862224280834198,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Our Services ",
+        "cleaned_text": "Our Services",
+        "confidence": 0.9510141015052795,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "الضغط عليa ervا",
+        "cleaned_text": "الضغط عليa ervا",
+        "confidence": 0.6896156072616577,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "Notarial Services",
+        "cleaned_text": "Notarial Services",
+        "confidence": 0.9924692511558533,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Legalizing  Document  Australiaط عليi٤الض",
+        "cleaned_text": "Legalizing Document Australiaط عليi٤الض",
+        "confidence": 0.8219209909439087,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Legalizing a Document in Australia h",
+        "cleaned_text": "Legalizing a Document in Australia h",
+        "confidence": 0.963843047618866,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Book an appointmentختيار",
+        "cleaned_text": "Book an appointmentختيار",
+        "confidence": 0.9648087620735168,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Book an appointment",
+        "cleaned_text": "Book an appointment",
+        "confidence": 0.991503894329071,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "ومن ثم إرسال المستند الذي تم تصديقه من قبل وزارة الخارجية الأسترالية للقنصلية للتصديق عليه المستند من",
+        "cleaned_text": "ومن ثم إرسال المستند الذي تم تصديقه من قبل وزارة الخارجية الأسترالية للقنصلية للتصديق عليه المستند من",
+        "confidence": 0.9353275895118713,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "ا ل ي Eيي    ع   يل ع يا و  ودي ي ويد    ي   ة  ة  ييي ي ل مي ي",
+        "cleaned_text": "ا ل ي Eيي ع يل ع يا و ودي ي ويد ي ة ة ييي ي ل مي ي",
+        "confidence": 0.4810703694820404,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "low",
+        "warnings": []
+      },
+      {
+        "original_text": "0$15",
+        "cleaned_text": "015",
+        "confidence": 0.4858570694923401,
+        "language": "en",
+        "is_valid": true,
+        "quality": "low",
+        "warnings": []
+      },
+      {
+        "original_text": "ذات الوثيقة وتصديقها",
+        "cleaned_text": "ذات الوثيقة وتصديقها",
+        "confidence": 0.9539066553115845,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "-القيمة ١مانة وخمسة دولار أسترالي فقط ، يتم الدفع من خلال أمرفقط بام",
+        "cleaned_text": "-القيمة ١مانة وخمسة دولار أسترالي فقط ، يتم الدفع من خلال أمرفقط بام",
+        "confidence": 0.8414452075958252,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Money Order$",
+        "cleaned_text": "Money Order",
+        "confidence": 0.7352063059806824,
+        "language": "en",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "على أحد العنوانين التاليين",
+        "cleaned_text": "على أحد العنوانين التاليين",
+        "confidence": 0.7662382125854492,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "medium",
+        "warnings": []
+      },
+      {
+        "original_text": "General Consulate f Egypt in Melbourne",
+        "cleaned_text": "General Consulate f Egypt in Melboume",
+        "confidence": 0.9398791790008545,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Postal address: Level 6, 50 Market Street Melbourne VIC 3000",
+        "cleaned_text": "Postal address Level 6, 50 Market Street Melboume VIC 3000",
+        "confidence": 0.9929767847061157,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Postal address: PO BOX 583 Collins St, West Melbourne, VIC 8007",
+        "cleaned_text": "Postal address PO BOX 583 Collins St, West Melboume, VIC 8007",
+        "confidence": 0.9859790205955505,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "يجب إرسال ظرف مدفوع مسبقا مدون عليه عوان صاحب الشان حتى يتسنى للقنصلية العامة إعادة المستند بعد التصديق",
+        "cleaned_text": "يجب إرسال ظرف مدفوع مسبقا مدون عليه عوان صاحب الشان حتى يتسنى للقنصلية العامة إعادة المستند بعد التصديق",
+        "confidence": 0.9062305688858032,
+        "language": "ar",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "A MUST provide: a prepaid self- addressed Postal envelope for return the documents. If sent by",
+        "cleaned_text": "A MUST provide a prepaid self- addressed Postal envelope for retum the documents. If sent by",
+        "confidence": 0.9840154647827148,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      },
+      {
+        "original_text": "Mail (Post).",
+        "cleaned_text": "Mail Post.",
+        "confidence": 0.9985625147819519,
+        "language": "en",
+        "is_valid": true,
+        "quality": "good",
+        "warnings": []
+      }
+    ],
+    "invalid_results": [
+      {
+        "original_text": "Consulate General of the Arab Republic of Egypt - Melbourne",
+        "cleaned_text": "Consulate General of the Arab Republic of Egypt - Melbourne",
+        "confidence": 0.9868890643119812,
+        "language": "ar",
+        "is_valid": false,
+        "quality": "good",
+        "warnings": [
+          "Expected Arabic text but found mostly non-Arabic"
+        ]
+      },
+      {
+        "original_text": "VIC, WA, SA & TAS.",
+        "cleaned_text": "VIC, WA, SA  TAS.",
+        "confidence": 0.9846214652061462,
+        "language": "ar",
+        "is_valid": false,
+        "quality": "good",
+        "warnings": [
+          "Expected Arabic text but found mostly non-Arabic"
+        ]
+      },
+      {
+        "original_text": "  ",
+        "cleaned_text": "",
+        "confidence": 0.4717445969581604,
+        "language": "en",
+        "is_valid": false,
+        "quality": "low",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": ":",
+        "cleaned_text": "",
+        "confidence": 0.5171917676925659,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": " -",
+        "cleaned_text": "-",
+        "confidence": 0.6022118330001831,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short",
+          "Suspicious character patterns detected"
+        ]
+      },
+      {
+        "original_text": "$0",
+        "cleaned_text": "0",
+        "confidence": 0.6381862163543701,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": "-",
+        "cleaned_text": "-",
+        "confidence": 0.6643515229225159,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short",
+          "Suspicious character patterns detected"
+        ]
+      },
+      {
+        "original_text": "$0:",
+        "cleaned_text": "0",
+        "confidence": 0.721781313419342,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": "  ",
+        "cleaned_text": "",
+        "confidence": 0.5603175163269043,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": "-",
+        "cleaned_text": "-",
+        "confidence": 0.6678761839866638,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short",
+          "Suspicious character patterns detected"
+        ]
+      },
+      {
+        "original_text": "-",
+        "cleaned_text": "-",
+        "confidence": 0.7027915716171265,
+        "language": "ar",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short",
+          "Expected Arabic text but found mostly non-Arabic"
+        ]
+      },
+      {
+        "original_text": "-",
+        "cleaned_text": "-",
+        "confidence": 0.9779329299926758,
+        "language": "en",
+        "is_valid": false,
+        "quality": "good",
+        "warnings": [
+          "Text too short",
+          "Suspicious character patterns detected"
+        ]
+      },
+      {
+        "original_text": "   5 ",
+        "cleaned_text": "5",
+        "confidence": 0.5713219046592712,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": "4",
+        "cleaned_text": "4",
+        "confidence": 0.503125786781311,
+        "language": "en",
+        "is_valid": false,
+        "quality": "medium",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": "Postal address: Level 6, 50 Market Street Melbourne VIC 3000",
+        "cleaned_text": "Postal address Level 6, 50 Market Street Melbourne VIC 3000",
+        "confidence": 0.9903010129928589,
+        "language": "ar",
+        "is_valid": false,
+        "quality": "good",
+        "warnings": [
+          "Expected Arabic text but found mostly non-Arabic"
+        ]
+      },
+      {
+        "original_text": "Postal address: PO BOX 583 Collins St, West Melbourne, VIC 8007",
+        "cleaned_text": "Postal address PO BOX 583 Collins St, West Melbourne, VIC 8007",
+        "confidence": 0.9874258637428284,
+        "language": "ar",
+        "is_valid": false,
+        "quality": "good",
+        "warnings": [
+          "Expected Arabic text but found mostly non-Arabic"
+        ]
+      },
+      {
+        "original_text": " 5",
+        "cleaned_text": "5",
+        "confidence": 0.4580003619194031,
+        "language": "en",
+        "is_valid": false,
+        "quality": "low",
+        "warnings": [
+          "Text too short"
+        ]
+      },
+      {
+        "original_text": "A MUST provide: a prepaid self- addressed Postal envelope for return the documents. If sent by",
+        "cleaned_text": "A MUST provide a prepaid self- addressed Postal envelope for return the documents. If sent by",
+        "confidence": 0.9843581914901733,
+        "language": "ar",
+        "is_valid": false,
+        "quality": "good",
+        "warnings": [
+          "Expected Arabic text but found mostly non-Arabic"
+        ]
+      },
+      {
+        "original_text": "Mail (Post).",
+        "cleaned_text": "Mail Post.",
+        "confidence": 0.9542944431304932,
+        "language": "ar",
+        "is_valid": false,
+        "quality": "good",
+        "warnings": [
+          "Expected Arabic text but found mostly non-Arabic"
+        ]
+      }
+    ],
+    "full_text": "القتصلية العامة لجمهورية مصر العربية ملبورن Consulate General of the Arab Republic of Egypt - Melboume VIC, WA, SA  TAS. خطوات تقديم التصديقات كلا من شهادة ميلاد، شهادة زواج، شهادة تغيير الإسمالإسم العائلي 55 For Birth, and Marriage Change name, and Death certificates ONLY.hة فقlفg دةlشه For Birth, and Marriage Change name, and Death certificates ONLY. 5 إجراءاتا وات الصقالاة ص الشااي والتوقجة ص العبية أولأ تقديم الخدمة بالحضور شخصيا الى مقر القتصلية العامة تعتمدالقصليةاعامةاتم تصديق AUTHINTECATION STAMP نوزارة الخارجي الاسترالية،ولاتعتد بالتصديق اا ApotillDFAT يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية الدخول على الموقع الالكتروني لوزارة الخارجية الأسترالية هو Smart Traveller Our Servicsختار Our Services الضغط عليa vا Notarial Services Legaliing Document Australiaط علىiالض Legalizing a Document in Australia h Book an appointmentختيار Book an appointment ومن ثم الحضور أمام القنصلية للتصديق عليه المستند من القنصلية العامة بقيمة ١مائة خمسة دولار أسترالى فقط، كما يمكن أن تقوم القنصلية العامة بترجمة ذات الوثيقة وتصديقها المدة الزمنية لإنهاء الخدمة في ذات اليوم الرسوم المطلوبة القيمة ١مائة وخمسة دولار أستراليفقط في حالة الحضور للقنصلية العامة يتم الدفع بالكارت البنكي أونقدأ ثاتيأ في حالة تقديم التصديق للقنصلية العامة بارساله بالبريد -خطوات حجز موعد مع وزارة الخارجية الأسترالية عمدالقتصليةالعامةاتم صديق AUTHINTECATIONSTAMP ارة الارجي الاسرا، واتعدالتصديق ا ApostilleDFAT يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية 5 - الدخول علي الموقع الالكترونيلوزارة الخارجية الأسترالية هوا SmartTravelle Our Servicesختیار- Our Services الضغط عليa ervا Notarial Services Legalizing Document Australiaط عليi٤الض Legalizing a Document in Australia h Book an appointmentختيار Book an appointment ومن ثم إرسال المستند الذي تم تصديقه من قبل وزارة الخارجية الأسترالية للقنصلية للتصديق عليه المستند من ا ل ي Eيي ع يل ع يا و ودي ي ويد ي ة ة ييي ي ل مي ي 015 ذات الوثيقة وتصديقها -القيمة ١مانة وخمسة دولار أسترالي فقط ، يتم الدفع من خلال أمرفقط بام Money Order على أحد العنوانين التاليين General Consulate f Egypt in Melboume Postal address Level 6, 50 Market Street Melboume VIC 3000 Postal address PO BOX 583 Collins St, West Melboume, VIC 8007 يجب إرسال ظرف مدفوع مسبقا مدون عليه عوان صاحب الشان حتى يتسنى للقنصلية العامة إعادة المستند بعد التصديق A MUST provide a prepaid self- addressed Postal envelope for retum the documents. If sent by Mail Post.",
+    "quality_metrics": {
+      "total_blocks": 79,
+      "valid_blocks": 60,
+      "average_confidence": 0.829,
+      "text_quality_distribution": {
+        "good": 44,
+        "medium": 13,
+        "low": 3
+      }
+    }
+  },
+  "statistics": {
+    "ocr": {
+      "total_blocks": 79,
+      "average_confidence": 0.829,
+      "min_confidence": 0.409,
+      "max_confidence": 0.999,
+      "arabic_blocks": 41,
+      "english_blocks": 38,
+      "high_confidence_blocks": 51,
+      "confidence_distribution": {
+        "low": 5,
+        "medium": 23,
+        "high": 51
+      }
+    },
+    "quality": {
+      "total_blocks": 79,
+      "valid_blocks": 60,
+      "average_confidence": 0.829,
+      "text_quality_distribution": {
+        "good": 44,
+        "medium": 13,
+        "low": 3
+      }
+    }
+  },
+  "final_text": "القتصلية العامة لجمهورية مصر العربية ملبورن Consulate General of the Arab Republic of Egypt - Melboume VIC, WA, SA  TAS. خطوات تقديم التصديقات كلا من شهادة ميلاد، شهادة زواج، شهادة تغيير الإسمالإسم العائلي 55 For Birth, and Marriage Change name, and Death certificates ONLY.hة فقlفg دةlشه For Birth, and Marriage Change name, and Death certificates ONLY. 5 إجراءاتا وات الصقالاة ص الشااي والتوقجة ص العبية أولأ تقديم الخدمة بالحضور شخصيا الى مقر القتصلية العامة تعتمدالقصليةاعامةاتم تصديق AUTHINTECATION STAMP نوزارة الخارجي الاسترالية،ولاتعتد بالتصديق اا ApotillDFAT يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية الدخول على الموقع الالكتروني لوزارة الخارجية الأسترالية هو Smart Traveller Our Servicsختار Our Services الضغط عليa vا Notarial Services Legaliing Document Australiaط علىiالض Legalizing a Document in Australia h Book an appointmentختيار Book an appointment ومن ثم الحضور أمام القنصلية للتصديق عليه المستند من القنصلية العامة بقيمة ١مائة خمسة دولار أسترالى فقط، كما يمكن أن تقوم القنصلية العامة بترجمة ذات الوثيقة وتصديقها المدة الزمنية لإنهاء الخدمة في ذات اليوم الرسوم المطلوبة القيمة ١مائة وخمسة دولار أستراليفقط في حالة الحضور للقنصلية العامة يتم الدفع بالكارت البنكي أونقدأ ثاتيأ في حالة تقديم التصديق للقنصلية العامة بارساله بالبريد -خطوات حجز موعد مع وزارة الخارجية الأسترالية عمدالقتصليةالعامةاتم صديق AUTHINTECATIONSTAMP ارة الارجي الاسرا، واتعدالتصديق ا ApostilleDFAT يرجى الإطلاع على خطوات الحجز مع وزارة الخارجية الأسترالية 5 - الدخول علي الموقع الالكترونيلوزارة الخارجية الأسترالية هوا SmartTravelle Our Servicesختیار- Our Services الضغط عليa ervا Notarial Services Legalizing Document Australiaط عليi٤الض Legalizing a Document in Australia h Book an appointmentختيار Book an appointment ومن ثم إرسال المستند الذي تم تصديقه من قبل وزارة الخارجية الأسترالية للقنصلية للتصديق عليه المستند من ا ل ي Eيي ع يل ع يا و ودي ي ويد ي ة ة ييي ي ل مي ي 015 ذات الوثيقة وتصديقها -القيمة ١مانة وخمسة دولار أسترالي فقط ، يتم الدفع من خلال أمرفقط بام Money Order على أحد العنوانين التاليين General Consulate f Egypt in Melboume Postal address Level 6, 50 Market Street Melboume VIC 3000 Postal address PO BOX 583 Collins St, West Melboume, VIC 8007 يجب إرسال ظرف مدفوع مسبقا مدون عليه عوان صاحب الشان حتى يتسنى للقنصلية العامة إعادة المستند بعد التصديق A MUST provide a prepaid self- addressed Postal envelope for retum the documents. If sent by Mail Post."
+}
