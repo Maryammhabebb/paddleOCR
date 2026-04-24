@@ -1,21 +1,38 @@
-# Ignore all folders
-*/
+# macOS
+.DS_Store
 
-# Allow root files
-!*/
-
-# Allow specific folder
-!ocr_core/
-
-# Allow files inside ocr_core
-!ocr_core/**
-
-# Allow individual files everywhere
-!*.py
-!*.txt
-!*.md
-!*.json
-
-ocr_env/
+# Python cache/build
 __pycache__/
-*.pyc
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+ocr_env/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+
+# Pipeline outputs
+outputs/
+batch_results.json
+*_ppstructure.json
+
+# Optional local data dumps
+*.tmp
