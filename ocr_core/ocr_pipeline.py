@@ -5,7 +5,7 @@ import json
 import logging
 import time
 from pathlib import Path
-from typing import Dict, Optional, Union
+from typing import Dict, Optional, Union, List
 from dataclasses import asdict
 
 from .config import OCRConfig, CPU_CONFIG
@@ -13,23 +13,40 @@ from .preprocessing import DocumentPreprocessor
 from .ocr_engine import MultiLanguageOCREngine
 from .postprocessing import OCRPostProcessor
 from .document_handler import DocumentHandler
+from .pp_structure_extractor import PPStructureExtractor
 
 logger = logging.getLogger(__name__)
 
 class OCRPipeline:
     """Production-grade OCR pipeline for document processing"""
     
-    def __init__(self, config: OCRConfig = None):
+    def __init__(self, config: OCRConfig = None, enable_table_detection: bool = True):
         """Initialize the pipeline"""
         self.config = config or CPU_CONFIG
+        self.enable_table_detection = enable_table_detection
+        
         self.preprocessor = DocumentPreprocessor()
         self.ocr_engine = MultiLanguageOCREngine(self.config)
         self.postprocessor = OCRPostProcessor()
         self.doc_handler = DocumentHandler()
         
+        # Initialize table detection modules if enabled
+        self.table_extractor = None
+        
+        if self.enable_table_detection:
+            try:
+                logger.info("Initializing PPStructureV3 for table detection...")
+                use_gpu = bool(getattr(self.config, 'use_gpu', False))
+                self.table_extractor = PPStructureExtractor(use_gpu=use_gpu)
+                logger.info("✓ Table detection initialized")
+            except Exception as e:
+                logger.warning(f"Table detection initialization failed: {e}. Continuing without table detection.")
+                self.enable_table_detection = False
+        
         logger.info("OCR Pipeline initialized")
         logger.info(f"Configuration: Languages={self.config.languages}, "
-                   f"Preprocessing={self.config.enable_denoising and self.config.enable_deskew}")
+                   f"Preprocessing={self.config.enable_denoising and self.config.enable_deskew}, "
+                   f"Table Detection={self.enable_table_detection}")
     
     def process_document(self, file_path: str, 
                         save_processed: bool = False) -> Dict:
@@ -209,7 +226,23 @@ class OCRPipeline:
                 cv2.imwrite(output_path, image)
                 logger.info(f"  Saved processed image: {output_path}")
             
-            # Step 2: OCR
+            # Step 2: Extract tables if enabled
+            tables_output = []
+            if self.enable_table_detection:
+                logger.info("→ Detecting and extracting tables...")
+                tables_output = self._extract_tables(image)
+
+                # Fallback: PPStructure may miss tables after heavy preprocessing.
+                # Retry detection on the original image if no tables were found.
+                if not tables_output:
+                    original_image = cv2.imread(str(image_path))
+                    if original_image is not None:
+                        logger.info("→ No tables on preprocessed image, retrying on original image...")
+                        tables_output = self._extract_tables(original_image)
+                    else:
+                        logger.warning("Could not load original image for table detection fallback")
+            
+            # Step 3: OCR
             logger.info("→ Running OCR...")
             ocr_results = self.ocr_engine.process_document(image)
             
@@ -234,6 +267,7 @@ class OCRPipeline:
                     'path': str(image_path),
                     'processed_time_seconds': round(elapsed, 2)
                 },
+                'tables': tables_output,
                 'raw_ocr': {
                     'arabic_results': [r.to_dict() for r in ocr_results['ar']],
                     'english_results': [r.to_dict() for r in ocr_results['en']],
@@ -241,7 +275,8 @@ class OCRPipeline:
                 'processed': processed_results,
                 'statistics': {
                     'ocr': ocr_stats,
-                    'quality': processed_results['quality_metrics']
+                    'quality': processed_results['quality_metrics'],
+                    'tables_detected': len(tables_output)
                 },
                 'final_text': processed_results['full_text'],
                 'retry_count': 0
@@ -258,10 +293,89 @@ class OCRPipeline:
                 'document': {'path': str(image_path)}
             }
     
-    def _process_image_enhanced(self, image_path: str, original_image: np.ndarray, 
-                               original_results: Dict, original_stats: Dict) -> Optional[Dict]:
+    
+    def _extract_tables(self, image: np.ndarray, page_num: int = 1) -> List[Dict]:
         """
-        Retry processing with aggressive preprocessing for low confidence
+        Extract tables from image using PPStructureV3
+        
+        Args:
+            image: Input image
+            page_num: Page number for metadata
+            
+        Returns:
+            List of extracted table dictionaries
+        """
+        if self.table_extractor is None:
+            logger.warning("Table extraction modules not initialized")
+            return []
+        
+        try:
+            logger.info("  → Detecting and extracting table structures with PPStructureV3...")
+            table_structures = self.table_extractor.detect_and_extract_tables(image)
+            
+            if not table_structures:
+                logger.info("  → No tables detected")
+                return []
+            
+            logger.info(f"  → Found {len(table_structures)} table(s)")
+            
+            # Convert PPStructure output to normalized schema used by the pipeline.
+            tables_output = []
+            
+            for table_structure in table_structures:
+                logger.info(f"  → Processing table {table_structure.table_id}...")
+
+                headers = table_structure.headers if table_structure.headers else (table_structure.rows[0] if table_structure.rows else [])
+                rows = table_structure.rows[1:] if table_structure.rows else []
+
+                non_empty_cells = sum(1 for row in table_structure.rows for cell in row if str(cell).strip())
+                total_cells = table_structure.num_rows * table_structure.num_cols
+
+                normalized = {
+                    'table_id': table_structure.table_id,
+                    'element_type': 'table',
+                    'page_number': page_num,
+                    'table_data': {
+                        'headers': headers,
+                        'rows': rows,
+                        'shape': [table_structure.num_rows, table_structure.num_cols]
+                    },
+                    'structure': {
+                        'num_rows': table_structure.num_rows,
+                        'num_cols': table_structure.num_cols,
+                        'bbox': list(table_structure.bbox),
+                        'confidence': table_structure.confidence
+                    },
+                    'metadata': {
+                        'table_id': table_structure.table_id,
+                        'page_number': page_num,
+                        'total_cells': total_cells,
+                        'extracted_cells': len(table_structure.cells),
+                        'non_empty_cells': non_empty_cells,
+                        'average_confidence': (
+                            sum(c.confidence for c in table_structure.cells) / len(table_structure.cells)
+                            if table_structure.cells else 0.0
+                        )
+                    }
+                }
+                tables_output.append(normalized)
+                
+                logger.info(
+                    f"  ✓ Table extracted: {table_structure.num_rows}x{table_structure.num_cols} "
+                    f"({len(table_structure.cells)} cells), confidence={table_structure.confidence:.3f}"
+                )
+            
+            logger.info(f"✓ Table extraction complete: {len(tables_output)} table(s)")
+            return tables_output
+            
+        except Exception as e:
+            logger.error(f"Table extraction failed: {e}", exc_info=True)
+            return []
+    
+    def _process_image_enhanced(self, image_path: str, original_image: np.ndarray,
+                                original_results: Dict, original_stats: Dict) -> Optional[Dict]:
+        """
+        Apply aggressive preprocessing if OCR confidence is low
         
         Args:
             image_path: Path to original image

@@ -1,7 +1,9 @@
-"""Post-processing and validation module for OCR results"""
+"""Post-processing, validation, and text formatting module for OCR results"""
 import re
-from typing import List, Dict
+import json
 import logging
+from pathlib import Path
+from typing import List, Dict, Optional, Union
 
 logger = logging.getLogger(__name__)
 
@@ -22,7 +24,7 @@ class OCRPostProcessor:
     
     @staticmethod
     def fix_dates_and_numbers(text: str) -> str:
-        """Fix dates missing slashes/dashes"""
+        """Fix dates missing slashes/dashes (handles both Arabic and English numerals)"""
         # Pattern 1: Two 4-digit Arabic years without separator (YYYYYYYY → YYYY/YYYY)
         text = re.sub(r'([٢٠-٩]{4})([٢٠-٩]{4})', r'\1/\2', text)
         
@@ -226,26 +228,255 @@ class OCRPostProcessor:
         return processed
 
 
+# ============================================================================
+# TEXT FORMATTING AND EXTRACTION UTILITIES (consolidated from extract_text.py)
+# ============================================================================
+
+def format_text_for_readability(text: str, max_line_length: int = 90) -> str:
+    """Format extracted text with proper line breaks for readability"""
+    text = re.sub(r'\s+', ' ', text).strip()
+    sentences = re.split(r'(?<=[.!?])\s+|(?<=[:])\s+', text)
+    
+    formatted_lines = []
+    current_paragraph = []
+    current_length = 0
+    
+    for sentence in sentences:
+        sentence = sentence.strip()
+        if not sentence:
+            continue
+        
+        if len(sentence) > max_line_length:
+            words = sentence.split()
+            line = ""
+            for word in words:
+                if len(line) + len(word) + 1 <= max_line_length:
+                    line += word + " "
+                else:
+                    if line.strip():
+                        formatted_lines.append(line.strip())
+                    line = word + " "
+            if line.strip():
+                formatted_lines.append(line.strip())
+        else:
+            if current_length + len(sentence) + 1 > max_line_length:
+                if current_paragraph:
+                    formatted_lines.append(" ".join(current_paragraph))
+                current_paragraph = [sentence]
+                current_length = len(sentence)
+            else:
+                current_paragraph.append(sentence)
+                current_length += len(sentence) + 1
+    
+    if current_paragraph:
+        formatted_lines.append(" ".join(current_paragraph))
+    
+    return "\n\n".join(formatted_lines)
+
+
+def extract_text_from_json(json_file: str, output_file: str = None, format_output: bool = True) -> str:
+    """Extract text from OCR results JSON file"""
+    try:
+        with open(json_file, 'r', encoding='utf-8') as f:
+            results = json.load(f)
+        
+        # Try different text field locations
+        if 'final_text' in results:
+            text = results['final_text']
+        elif 'combined_text' in results:
+            text = results['combined_text']
+        elif 'processed' in results and 'full_text' in results['processed']:
+            text = results['processed']['full_text']
+        else:
+            text = ""
+            for key in results.keys():
+                if isinstance(results[key], str) and len(results[key]) > 100:
+                    text = results[key]
+                    break
+        
+        if not text:
+            logger.warning("No text field found in JSON results")
+            return ""
+        
+        if format_output:
+            text = format_text_for_readability(text)
+        
+        if output_file:
+            with open(output_file, 'w', encoding='utf-8') as f:
+                f.write(text)
+            logger.info(f"Text saved to: {output_file}")
+        
+        return text
+    except Exception as e:
+        logger.error(f"Failed to extract text: {e}")
+        return ""
+
+
+def compare_texts(original_file: str, extracted_file: str, output_file: str = None) -> Dict:
+    """Compare original text with extracted text"""
+    try:
+        with open(original_file, 'r', encoding='utf-8') as f:
+            original = f.read()
+        with open(extracted_file, 'r', encoding='utf-8') as f:
+            extracted = f.read()
+        
+        original_lines = original.strip().split('\n')
+        extracted_lines = extracted.strip().split('\n')
+        
+        comparison = {
+            'original_length': len(original),
+            'extracted_length': len(extracted),
+            'original_lines': len(original_lines),
+            'extracted_lines': len(extracted_lines),
+            'character_difference': abs(len(original) - len(extracted)),
+            'line_difference': abs(len(original_lines) - len(extracted_lines)),
+            'match_percentage': round((min(len(original), len(extracted)) / max(len(original), len(extracted)) * 100), 2) if max(len(original), len(extracted)) > 0 else 0
+        }
+        
+        if output_file:
+            with open(output_file, 'w', encoding='utf-8') as f:
+                json.dump(comparison, f, ensure_ascii=False, indent=2)
+            logger.info(f"Comparison report saved to: {output_file}")
+        
+        return comparison
+    except Exception as e:
+        logger.error(f"Failed to compare texts: {e}")
+        return {}
+
+
+# ============================================================================
+# RESULTS FORMATTING UTILITIES (consolidated from results_formatter.py)
+# ============================================================================
+
+class ResultsFormatter:
+    """Format and filter OCR results for clean output"""
+    
+    CONFIDENCE_THRESHOLD = 0.9
+    
+    @staticmethod
+    def extract_high_confidence(ocr_results: Dict, threshold: float = 0.9) -> Dict:
+        """Extract only high-confidence results"""
+        high_conf = {
+            'metadata': {'threshold': threshold, 'total_results': 0, 'high_confidence_results': 0},
+            'documents': []
+        }
+        
+        for doc in ocr_results.get('documents', []):
+            if doc['status'] != 'success':
+                continue
+            
+            doc_results = {
+                'path': doc['document']['path'],
+                'total_blocks': 0,
+                'high_confidence_blocks': 0,
+                'text_blocks': [],
+                'method': 'unknown'
+            }
+            
+            # Case 1: Image with OCR results
+            if 'raw_ocr' in doc:
+                doc_results['method'] = 'ocr'
+                all_results = doc['raw_ocr'].get('arabic_results', []) + doc['raw_ocr'].get('english_results', [])
+                
+                for result in all_results:
+                    conf = result.get('confidence', 0)
+                    high_conf['metadata']['total_results'] += 1
+                    doc_results['total_blocks'] += 1
+                    
+                    if conf >= threshold:
+                        text = OCRPostProcessor.fix_dates_and_numbers(result.get('text', ''))
+                        doc_results['text_blocks'].append({
+                            'text': text,
+                            'confidence': conf,
+                            'language': result.get('language', 'unknown')
+                        })
+                        high_conf['metadata']['high_confidence_results'] += 1
+                        doc_results['high_confidence_blocks'] += 1
+            
+            # Case 2: PDF with extracted text
+            elif 'combined_text' in doc:
+                doc_results['method'] = 'text_extraction'
+                text = doc.get('combined_text', '')
+                if text:
+                    fixed_text = OCRPostProcessor.fix_dates_and_numbers(text)
+                    doc_results['text_blocks'].append({
+                        'text': fixed_text,
+                        'confidence': 0.99,
+                        'method': 'text_extraction'
+                    })
+                    high_conf['metadata']['total_results'] += 1
+                    high_conf['metadata']['high_confidence_results'] += 1
+                    doc_results['total_blocks'] = 1
+                    doc_results['high_confidence_blocks'] = 1
+            
+            if doc_results['text_blocks']:
+                high_conf['documents'].append(doc_results)
+        
+        return high_conf
+    
+    @staticmethod
+    def format_clean_text(high_conf_results: Dict, include_confidence: bool = False, simple: bool = False) -> str:
+        """Format high-confidence results as clean readable text"""
+        lines = []
+        
+        if simple:
+            for doc in high_conf_results['documents']:
+                for block in doc['text_blocks']:
+                    text = block['text']
+                    if include_confidence:
+                        lines.append(f"{text} [{block['confidence']:.2f}]")
+                    else:
+                        lines.append(text)
+        else:
+            for doc in high_conf_results['documents']:
+                lines.append(f"\n{'='*80}")
+                lines.append(f"FILE: {doc['path']}")
+                lines.append(f"High Confidence: {doc['high_confidence_blocks']}/{doc['total_blocks']}")
+                lines.append(f"{'='*80}\n")
+                
+                for block in doc['text_blocks']:
+                    text = block['text']
+                    if include_confidence:
+                        lines.append(f"{text} [{block['confidence']:.2f}]")
+                    else:
+                        lines.append(text)
+        
+        return "\n".join(lines)
+    
+    @staticmethod
+    def save_high_confidence_results(ocr_results: Dict, output_dir: str = "batch_results", threshold: float = 0.9):
+        """Save high-confidence results to files"""
+        output_path = Path(output_dir)
+        output_path.mkdir(exist_ok=True)
+        
+        high_conf = ResultsFormatter.extract_high_confidence(ocr_results, threshold)
+        
+        # Save as JSON
+        json_file = output_path / f"high_confidence_{int(threshold*100)}.json"
+        with open(json_file, 'w', encoding='utf-8') as f:
+            json.dump(high_conf, f, ensure_ascii=False, indent=2)
+        logger.info(f"✓ Saved: {json_file}")
+        
+        # Save as clean text
+        clean_text = ResultsFormatter.format_clean_text(high_conf, simple=True)
+        txt_file = output_path / f"high_confidence_{int(threshold*100)}.txt"
+        with open(txt_file, 'w', encoding='utf-8') as f:
+            f.write(clean_text)
+        logger.info(f"✓ Saved: {txt_file}")
+        
+        # Save detailed text
+        detailed_text = ResultsFormatter.format_clean_text(high_conf, include_confidence=True, simple=False)
+        detail_file = output_path / f"high_confidence_{int(threshold*100)}_detailed.txt"
+        with open(detail_file, 'w', encoding='utf-8') as f:
+            f.write(detailed_text)
+        logger.info(f"✓ Saved: {detail_file}")
+        
+        total = high_conf['metadata']['total_results']
+        high = high_conf['metadata']['high_confidence_results']
+        pct = (high / total * 100) if total > 0 else 0
+        print(f"\n📊 High Confidence Results (>{threshold*100:.0f}%): {high}/{total} ({pct:.1f}%)")
+
+
 if __name__ == "__main__":
     logging.basicConfig(level=logging.INFO)
-    
-    # Test post-processor
-    test_results = [
-        type('Result', (), {
-            'text': 'Hello Wörld',
-            'confidence': 0.95,
-            'language': 'en',
-            'is_arabic': False
-        })(),
-        type('Result', (), {
-            'text': 'مرحبا بك',
-            'confidence': 0.75,
-            'language': 'ar',
-            'is_arabic': True
-        })(),
-    ]
-    
-    processed = OCRPostProcessor.process_results(test_results)
-    print(f"✓ Processed {processed['quality_metrics']['total_blocks']} blocks")
-    print(f"Valid: {processed['quality_metrics']['valid_blocks']}")
-    print(f"Full text: {processed['full_text']}")
+    print("✓ Postprocessing module ready")

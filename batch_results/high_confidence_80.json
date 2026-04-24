@@ -1,188 +1,273 @@
 {
   "metadata": {
     "threshold": 0.8,
-    "total_results": 72,
-    "high_confidence_results": 35
+    "total_results": 102,
+    "high_confidence_results": 52
   },
   "documents": [
     {
-      "path": "adib_documents/511.jpg",
-      "total_blocks": 72,
-      "high_confidence_blocks": 35,
+      "path": "adib_documents/9GIeH.jpeg",
+      "total_blocks": 102,
+      "high_confidence_blocks": 52,
       "text_blocks": [
         {
-          "text": "الرقم",
-          "confidence": 0.92,
+          "text": "الدور الثاني",
+          "confidence": 0.879,
           "language": "ar"
         },
         {
-          "text": "مرقات",
-          "confidence": 0.872,
+          "text": "مواعيد امتحان الصف الثاني الثانوي",
+          "confidence": 0.932,
           "language": "ar"
         },
         {
-          "text": "٢٧ ٢٠٢٥",
-          "confidence": 0.828,
+          "text": "البعوث الإسلامية",
+          "confidence": 0.99,
           "language": "ar"
         },
         {
-          "text": "قرار",
-          "confidence": 0.958,
+          "text": "البعوث الإسلامية",
+          "confidence": 0.976,
           "language": "ar"
         },
         {
-          "text": "صادر",
-          "confidence": 0.957,
+          "text": "ل٢٠٢١/٢٠٢٠/١٤/٤٢",
+          "confidence": 0.806,
           "language": "ar"
         },
         {
-          "text": "وزير السياحة والآثار",
-          "confidence": 0.94,
+          "text": "إلى",
+          "confidence": 0.823,
           "language": "ar"
         },
         {
-          "text": "صادر بتاريخ ٢٠٢٥٣",
-          "confidence": 0.864,
-          "language": "ar"
-        },
-        {
-          "text": "بشان شروط وضوابط الترخيص بوحدات شق الأجازات ",
-          "confidence": 0.913,
-          "language": "ar"
-        },
-        {
-          "text": "وزير السياحة والآثار",
-          "confidence": 0.918,
-          "language": "ar"
-        },
-        {
-          "text": "بعد الاطلاع على قانون المنشأت الفندقية والسياحية الصادر بالقانون رقم ٨ لسنة ٤٢٠٢٢",
-          "confidence": 0.893,
-          "language": "ar"
-        },
-        {
-          "text": "وعلى قانون إنشاء الغرف السياحية وتنظيم اتحاد لها الصادر بالقانون رقم ٢٧ لسنة ٢٠٢٣؛",
+          "text": "من",
           "confidence": 0.934,
           "language": "ar"
         },
         {
-          "text": "وعلى قرار رنيس الجمهورية رقم ٢٥٨ لسنة ٢٠٢٤ بتشكيل الحكومة،؛",
-          "confidence": 0.922,
+          "text": "زمن الإجابة",
+          "confidence": 0.938,
           "language": "ar"
         },
         {
-          "text": "وعلى كتب رئيس الإدارة المركزية للمنشأت الفندقية والمحال والأنشطة السياحية وأخرها الكتاب رقم ٣٩٥ بتاريخ",
+          "text": "ادة",
+          "confidence": 0.988,
+          "language": "ar"
+        },
+        {
+          "text": "أيام الامتحان",
+          "confidence": 0.905,
+          "language": "ar"
+        },
+        {
+          "text": "١١",
+          "confidence": 0.921,
+          "language": "ar"
+        },
+        {
+          "text": "ساعتان",
+          "confidence": 0.992,
+          "language": "ar"
+        },
+        {
+          "text": "القرآن الكريمالتجويدالفقه المنطق",
           "confidence": 0.934,
           "language": "ar"
         },
         {
-          "text": "٢٠٢٥/١٣٢٦ ومرفقاته",
-          "confidence": 0.858,
+          "text": "٢٠٢١/٨١/٤",
+          "confidence": 0.911,
           "language": "ar"
         },
         {
-          "text": "وبعد اخذ رأي الاتحاد المصري للغرف السياحية؛",
-          "confidence": 0.967,
+          "text": "السبت",
+          "confidence": 0.91,
           "language": "ar"
         },
         {
-          "text": "وعلى كتاب المستشار القانوني للوزير المؤرخ ٢٠٢٥/١٣/٦",
-          "confidence": 0.853,
+          "text": "١١",
+          "confidence": 0.816,
           "language": "ar"
         },
         {
-          "text": "قرر",
-          "confidence": 0.837,
+          "text": "٩",
+          "confidence": 0.807,
           "language": "ar"
         },
         {
-          "text": "المادة الأولى",
-          "confidence": 0.958,
+          "text": "ساعتان",
+          "confidence": 0.994,
           "language": "ar"
         },
         {
-          "text": "في تطبيق أحكام هذا القرار يقصد بوحدات شقق الأجازات  ا كل وحدة مكونة من غرفة",
-          "confidence": 0.93,
+          "text": "التفسيرالحديث التوحيد",
+          "confidence": 0.931,
           "language": "ar"
         },
         {
-          "text": "واحدة على الأقل إجناح افيلا تقع في مبنى مستقل أو جزء من مبنى، ويتوافر فيها بعض الخدمات الأساسية مثل",
-          "confidence": 0.934,
+          "text": "٢٠٢١/٨١/٥",
+          "confidence": 0.85,
           "language": "ar"
         },
         {
-          "text": "خدمة الإشراف الداخليوتعد لاستقبال المصريين أو الأجانب",
-          "confidence": 0.923,
+          "text": "الأحد",
+          "confidence": 0.997,
           "language": "ar"
         },
         {
-          "text": "المادة الثاتية",
-          "confidence": 0.904,
+          "text": "ساعتان",
+          "confidence": 0.971,
           "language": "ar"
         },
         {
-          "text": "يشترط أن تكون شقق الأجازات  في منطقة سياحية أو داخل تجمع سكني مميز",
-          "confidence": 0.903,
+          "text": "النحو الصرف  مهارات اللغة العربية",
+          "confidence": 0.822,
           "language": "ar"
         },
         {
-          "text": "المادة الثالثة",
-          "confidence": 0.986,
+          "text": "٢٠٢١/١٨١٦",
+          "confidence": 0.889,
           "language": "ar"
         },
         {
-          "text": "يشترط للترخيص بوحدات شقق الأجازات استيفاء المستندات وتوافر الشروط والضوابط",
+          "text": "الاثنين",
           "confidence": 0.907,
           "language": "ar"
         },
         {
-          "text": "وسداد الرسوم المرفقة بهذا القرار",
+          "text": "ساعتان",
+          "confidence": 0.995,
+          "language": "ar"
+        },
+        {
+          "text": "البلاغة الأدب النصوص العروض",
+          "confidence": 0.862,
+          "language": "ar"
+        },
+        {
+          "text": "٢٠٢١/١٨١٧",
+          "confidence": 0.859,
+          "language": "ar"
+        },
+        {
+          "text": "الثلاثاء",
+          "confidence": 0.973,
+          "language": "ar"
+        },
+        {
+          "text": "التاريخ الجغرافيا الأجنبية",
+          "confidence": 0.843,
+          "language": "ar"
+        },
+        {
+          "text": "١",
+          "confidence": 0.908,
+          "language": "ar"
+        },
+        {
+          "text": "ساعتان",
+          "confidence": 0.909,
+          "language": "ar"
+        },
+        {
+          "text": "٢٠٢١/١٨١٨",
+          "confidence": 0.808,
+          "language": "ar"
+        },
+        {
+          "text": "الأريعاء",
           "confidence": 0.972,
           "language": "ar"
         },
         {
-          "text": "المادة الرابعة",
-          "confidence": 0.989,
+          "text": "كمبيوتروتكنولوجيا المعلومات",
+          "confidence": 0.913,
           "language": "ar"
         },
         {
-          "text": "ينشر هذا القرار في الوقائع المصرية، ويعمل به من الوم التالي لتاريخ نشره",
-          "confidence": 0.948,
+          "text": "ملاحظات",
+          "confidence": 0.972,
           "language": "ar"
         },
         {
-          "text": "شريت",
-          "confidence": 0.895,
+          "text": "المركز الإعلامئ التعنيمى",
+          "confidence": 0.92,
           "language": "ar"
         },
         {
-          "text": "٤٢٢",
-          "confidence": 0.812,
+          "text": "المختص",
+          "confidence": 0.983,
           "language": "ar"
         },
         {
-          "text": "(Holiday Home)",
-          "confidence": 0.904,
+          "text": "محمد أبوريه فتوح",
+          "confidence": 0.906,
+          "language": "ar"
+        },
+        {
+          "text": "الشيخ اأحمد عبد العظيم محمد",
+          "confidence": 0.802,
+          "language": "ar"
+        },
+        {
+          "text": "يعتمد،",
+          "confidence": 0.903,
+          "language": "ar"
+        },
+        {
+          "text": "رئيس قطاع المعاهد الأزهر",
+          "confidence": 0.936,
+          "language": "ar"
+        },
+        {
+          "text": "11",
+          "confidence": 0.961,
           "language": "en"
         },
         {
-          "text": "(",
-          "confidence": 0.812,
+          "text": "11",
+          "confidence": 0.963,
           "language": "en"
         },
         {
-          "text": "HolidayHome",
-          "confidence": 0.861,
+          "text": "9",
+          "confidence": 0.931,
           "language": "en"
         },
         {
-          "text": "House Keeping",
-          "confidence": 0.855,
+          "text": "5.51/A/10",
+          "confidence": 0.881,
           "language": "en"
         },
         {
-          "text": "Holiday Home",
-          "confidence": 0.845,
+          "text": "11",
+          "confidence": 0.96,
+          "language": "en"
+        },
+        {
+          "text": "9",
+          "confidence": 0.94,
+          "language": "en"
+        },
+        {
+          "text": "11",
+          "confidence": 0.828,
+          "language": "en"
+        },
+        {
+          "text": "9",
+          "confidence": 0.807,
+          "language": "en"
+        },
+        {
+          "text": "11",
+          "confidence": 0.934,
+          "language": "en"
+        },
+        {
+          "text": "9",
+          "confidence": 0.819,
           "language": "en"
         }
       ],
