@@ -70,7 +70,8 @@ class PPStructureTableExtractor:
                     if center and bbox_contains_point(cell_bbox, center[0], center[1]):
                         matched.append(line)
 
-                matched = sorted(matched, key=lambda x: x.get("confidence", 0), reverse=True)
+                # Preserve structural reading order inside a cell, not confidence ranking.
+                matched = sorted(matched, key=lambda x: x.get("index", 999999))
                 merged_text = " ".join([str(m.get("text", "")).strip() for m in matched if str(m.get("text", "")).strip()])
                 merged_conf = safe_mean([float(m.get("confidence", 0)) for m in matched]) if matched else 0.0
 
