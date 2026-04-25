@@ -21,7 +21,7 @@ class OCRPipeline:
         image = self.text_engine.read_image(image_path)
 
         text_output = self.text_engine.extract(image)
-        table_output = self.table_extractor.extract(image)
+        table_output = self.table_extractor.extract(image, text_output.get("lines", []))
 
         elapsed = round(time.time() - start, 2)
         table_conf = [t["metadata"]["average_confidence"] for t in table_output["tables"]]
