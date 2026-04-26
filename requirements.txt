@@ -13,12 +13,14 @@ Pillow>=10.0.0
 PyMuPDF>=1.23.8
 PyPDF2>=3.0.1
 
+# Table Detection & Extraction (Required for table detection)
+transformers>=4.35.0  # For Table Transformer model
+torch>=2.1.0  # Deep learning framework
+torchvision>=0.16.0  # Computer vision models
+timm>=0.9.0  # Timm models for transformers
+
 # Optional Dependencies (can be removed if not used)
 scipy>=1.11.4  # Optional: used by some image processing functions
-pytesseract>=0.3.10  # Optional: for Tesseract OCR (requires system installation)
-pdf-table-extractor>=0.0.3  # Optional: for advanced table extraction
-
-# Data Processing & Validation (Optional)
 pandas>=2.0.3  # Optional: for data analysis/export
 pydantic>=2.4.2  # Optional: for data validation models
 
@@ -30,9 +32,6 @@ python-multipart>=0.0.6  # Optional: required by FastAPI for file uploads
 # Utilities (Optional)
 python-dotenv>=1.0.0  # Optional: for loading environment variables
 python-docx>=0.8.11  # Optional: for generating Word documents
-
-# Logging (Optional)
-python-logging-loki>=0.3.2  # Optional: for centralized logging to Loki
 
 # Development & Testing
 pytest>=7.4.3

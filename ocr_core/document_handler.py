@@ -133,114 +133,8 @@ class DocumentHandler:
             logger.warning(f"Text extraction failed: {e}")
             return {}
     
-    def detect_tables(self, image: np.ndarray) -> List[Dict]:
-        """
-        Detect tables in an image using contour detection
-        
-        Args:
-            image: Input image
-            
-        Returns:
-            List of detected table regions with bounding boxes
-        """
-        gray = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
-        
-        # Detect edges
-        edges = cv2.Canny(gray, 50, 150)
-        
-        # Dilate to connect nearby edges
-        kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (5, 5))
-        dilated = cv2.dilate(edges, kernel, iterations=2)
-        
-        # Find contours
-        contours, _ = cv2.findContours(dilated, cv2.RETR_TREE, cv2.CHAIN_APPROX_SIMPLE)
-        
-        tables = []
-        image_area = image.shape[0] * image.shape[1]
-        
-        for contour in contours:
-            x, y, w, h = cv2.boundingRect(contour)
-            
-            # Filter by size (not too small, not too large)
-            area = w * h
-            if area < (image_area * 0.05) or area > (image_area * 0.95):
-                continue
-            
-            # Check if it looks like a table (roughly square-ish with grid)
-            aspect_ratio = w / h if h > 0 else 0
-            if 0.3 < aspect_ratio < 3:  # Reasonable aspect ratio for tables
-                tables.append({
-                    'bbox': [x, y, x+w, y+h],
-                    'width': w,
-                    'height': h,
-                    'area': area,
-                    'confidence': self._calculate_table_confidence(image[y:y+h, x:x+w])
-                })
-        
-        # Sort by confidence
-        tables = sorted(tables, key=lambda x: x['confidence'], reverse=True)
-        
-        logger.info(f"Detected {len(tables)} potential tables")
-        return tables
-    
-    @staticmethod
-    def _calculate_table_confidence(region: np.ndarray) -> float:
-        """
-        Calculate confidence that a region contains a table
-        based on grid-like pattern detection
-        """
-        if region.size == 0:
-            return 0.0
-        
-        gray = cv2.cvtColor(region, cv2.COLOR_BGR2GRAY) if len(region.shape) == 3 else region
-        
-        # Detect edges (grid lines)
-        edges = cv2.Canny(gray, 50, 150)
-        
-        # Count horizontal and vertical lines
-        horizontal_kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (25, 1))
-        vertical_kernel = cv2.getStructuringElement(cv2.MORPH_RECT, (1, 25))
-        
-        h_lines = cv2.morphologyEx(edges, cv2.MORPH_OPEN, horizontal_kernel)
-        v_lines = cv2.morphologyEx(edges, cv2.MORPH_OPEN, vertical_kernel)
-        
-        h_count = cv2.countNonZero(h_lines)
-        v_count = cv2.countNonZero(v_lines)
-        
-        # Confidence based on grid line density
-        total_pixels = edges.shape[0] * edges.shape[1]
-        line_ratio = (h_count + v_count) / total_pixels if total_pixels > 0 else 0
-        
-        confidence = min(1.0, line_ratio * 10)  # Normalize to 0-1
-        return round(confidence, 3)
-    
-    def extract_table_regions(self, image: np.ndarray, 
-                             tables: List[Dict]) -> List[np.ndarray]:
-        """
-        Extract image regions containing tables
-        
-        Args:
-            image: Input image
-            tables: List of detected tables
-            
-        Returns:
-            List of cropped table images
-        """
-        table_images = []
-        
-        for table in tables:
-            x1, y1, x2, y2 = table['bbox']
-            # Add padding
-            padding = 10
-            x1 = max(0, x1 - padding)
-            y1 = max(0, y1 - padding)
-            x2 = min(image.shape[1], x2 + padding)
-            y2 = min(image.shape[0], y2 + padding)
-            
-            table_image = image[y1:y2, x1:x2]
-            table_images.append(table_image)
-        
-        return table_images
+
+
     
     def process_multiple_pages(self, file_path: str) -> List[Dict]:
         """
@@ -301,3 +195,30 @@ def extract_text_from_pdf(pdf_path: str) -> str:
     except Exception as e:
         logger.warning(f"Failed to extract text from PDF: {e}")
         return ""
+
+    def process_multiple_pages(self, file_path: str) -> List[Dict]:
+        """
+        Process a multi-page document (PDF or image)
+        
+        Returns:
+            List of pages with metadata
+        """
+        logger.info(f"Processing multi-page document: {file_path}")
+        
+        # Load document
+        images = self.load_document(file_path)
+        
+        # Handle single image
+        if isinstance(images, np.ndarray):
+            images = [images]
+        
+        pages = []
+        for page_num, image in enumerate(images, 1):
+            pages.append({
+                'page_number': page_num,
+                'image': image,
+                'height': image.shape[0],
+                'width': image.shape[1]
+            })
+            
+            logger.info(f"  Page {page_num}: Loaded ({image.shape[1]}x{image.shape[0]})")
