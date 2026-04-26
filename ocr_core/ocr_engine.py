@@ -1,11 +1,14 @@
 """Core OCR engine with multi-language support"""
+import os
 import cv2
 import numpy as np
-from paddleocr import PaddleOCR
 from typing import List, Dict, Tuple, Optional
 from dataclasses import dataclass
+from pathlib import Path
 import logging
 import time
+
+from .config import OCRConfig
 
 logger = logging.getLogger(__name__)
 
@@ -30,7 +33,7 @@ class OCRResult:
 class MultiLanguageOCREngine:
     """OCR engine supporting Arabic, English, and multiple languages"""
     
-    def __init__(self, config: 'OCRConfig' = None):
+    def __init__(self, config: OCRConfig = None):
         """Initialize OCR engine"""
         from .config import CPU_CONFIG
         if config is None:
@@ -43,6 +46,29 @@ class MultiLanguageOCREngine:
     def _init_models(self):
         """Initialize PaddleOCR models for each language"""
         self.models = {}
+        device = getattr(self.config, 'device', 'cpu')
+        models_root = None
+
+        # Avoid online model source checks on every startup when using cached models.
+        os.environ.setdefault("PADDLE_PDX_DISABLE_MODEL_SOURCE_CHECK", "True")
+
+        # Paddle 3.x on Windows can hit oneDNN/PIR runtime issues for OCR detection.
+        # Keep inference on the more stable path for this project.
+        os.environ["FLAGS_use_mkldnn"] = "0"
+        os.environ["FLAGS_enable_pir_api"] = "0"
+        os.environ["FLAGS_enable_pir_in_executor"] = "0"
+
+        # For offline deployment, set PADDLE_HOME to the local Paddle cache root.
+        # PaddleOCR expects cached models under <PADDLE_HOME>/official_models/.
+        if self.config.model_dir:
+            model_dir = Path(self.config.model_dir).resolve()
+            paddle_home = model_dir.parent if model_dir.name == "official_models" else model_dir
+            models_root = paddle_home / "official_models"
+            os.environ["PADDLE_HOME"] = str(paddle_home)
+            logger.info(f"Setting PADDLE_HOME to: {paddle_home}")
+
+        # Import PaddleOCR only after runtime flags are set.
+        from paddleocr import PaddleOCR
         
         for lang in self.config.languages:
             try:
@@ -50,7 +76,38 @@ class MultiLanguageOCREngine:
                 # Initialize with minimal parameters to avoid API conflicts
                 # Note: use_angle_cls and use_textline_orientation are mutually exclusive
                 # and can cause errors with newer PaddleOCR versions, so we omit them
-                ocr = PaddleOCR(lang=lang)
+                ocr_kwargs = {
+                    'device': device,
+                }
+
+                if models_root is not None:
+                    recognition_model = (
+                        'arabic_PP-OCRv5_mobile_rec'
+                        if lang == 'ar'
+                        else 'en_PP-OCRv5_mobile_rec'
+                    )
+                    ocr_kwargs.update({
+                        'doc_orientation_classify_model_name': 'PP-LCNet_x1_0_doc_ori',
+                        'doc_orientation_classify_model_dir': str(models_root / 'PP-LCNet_x1_0_doc_ori'),
+                        'doc_unwarping_model_name': 'UVDoc',
+                        'doc_unwarping_model_dir': str(models_root / 'UVDoc'),
+                        'textline_orientation_model_name': 'PP-LCNet_x1_0_textline_ori',
+                        'textline_orientation_model_dir': str(models_root / 'PP-LCNet_x1_0_textline_ori'),
+                        'text_detection_model_name': 'PP-OCRv5_server_det',
+                        'text_detection_model_dir': str(models_root / 'PP-OCRv5_server_det'),
+                        'text_recognition_model_name': recognition_model,
+                        'text_recognition_model_dir': str(models_root / recognition_model),
+                    })
+                else:
+                    ocr_kwargs['lang'] = lang
+
+                # PaddleOCR 3.x + Paddle 3.3 on Windows CPU can fail in oneDNN/PIR.
+                # Disabling MKLDNN/CINN forces the stable Paddle run mode.
+                if str(device).lower().startswith('cpu'):
+                    ocr_kwargs['enable_mkldnn'] = False
+                    ocr_kwargs['enable_cinn'] = False
+
+                ocr = PaddleOCR(**ocr_kwargs)
                 self.models[lang] = ocr
                 logger.info(f"✓ Model loaded for {lang}")
             except Exception as e:
@@ -76,9 +133,10 @@ class MultiLanguageOCREngine:
             ocr_results = []
             
             for page_result in result:
-                if not isinstance(page_result, dict):
+                # PaddleOCR may return plain dicts or OCRResult-like mapping objects.
+                if not hasattr(page_result, 'get'):
                     continue
-                
+
                 texts = page_result.get('rec_texts', [])
                 scores = page_result.get('rec_scores', [])
                 polys = page_result.get('dt_polys', [])

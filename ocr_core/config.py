@@ -10,7 +10,10 @@ class OCRConfig:
     languages: List[str] = None  # Will be set in __post_init__
     
     # PaddleOCR settings
-    model_dir: str = None  # Auto-download if None
+    # For offline deployment, set this to local model path (e.g., "./models/official_models")
+    # For online mode (default), leave as None to auto-download from internet
+    model_dir: str = None  # Auto-download if None. Set to local path for offline mode.
+    device: str = 'cpu'  # Use 'cpu' by default for broader compatibility
     
     # Preprocessing settings
     target_dpi: int = 300  # DPI for scanned documents
@@ -49,6 +52,7 @@ FAST_CONFIG = OCRConfig(
 )
 
 GPU_CONFIG = OCRConfig()
+GPU_CONFIG.device = 'gpu:0'
 DEV_CONFIG = OCRConfig(
     enable_denoising=True,
     enable_deskew=True,

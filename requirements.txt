@@ -17,6 +17,8 @@ PyPDF2>=3.0.1
 scipy>=1.11.4  # Optional: used by some image processing functions
 pytesseract>=0.3.10  # Optional: for Tesseract OCR (requires system installation)
 pdf-table-extractor>=0.0.3  # Optional: for advanced table extraction
+# pdf-table-extractor is omitted from default install because it pulls in pycrypto,
+# which does not build cleanly on Windows. Install it separately only if needed.
 
 # Data Processing & Validation (Optional)
 pandas>=2.0.3  # Optional: for data analysis/export
@@ -32,7 +34,7 @@ python-dotenv>=1.0.0  # Optional: for loading environment variables
 python-docx>=0.8.11  # Optional: for generating Word documents
 
 # Logging (Optional)
-python-logging-loki>=0.3.2  # Optional: for centralized logging to Loki
+python-logging-loki>=0.3.1  # Optional: for centralized logging to Loki
 
 # Development & Testing
 pytest>=7.4.3

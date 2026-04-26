@@ -24,3 +24,13 @@ env/
 models/
 data/
 .venv312
+
+.venv312/
+venv/
+
+*.json
+*.log
+*.txt
+batch_results/
+
+models/
