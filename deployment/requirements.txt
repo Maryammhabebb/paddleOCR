@@ -1,0 +1,42 @@
+# OCR Pipeline Requirements
+
+# Core OCR Engine
+paddlepaddle>=2.6.0
+paddleocr>=2.7.0.3
+
+# Image Processing (Required)
+opencv-python>=4.8.1.78
+numpy>=1.24.3
+Pillow>=10.0.0
+
+# PDF Support (Required)
+PyMuPDF>=1.23.8
+PyPDF2>=3.0.1
+
+# Optional Dependencies (can be removed if not used)
+scipy>=1.11.4  # Optional: used by some image processing functions
+pytesseract>=0.3.10  # Optional: for Tesseract OCR (requires system installation)
+# pdf-table-extractor is omitted from default install because it pulls in pycrypto,
+# which does not build cleanly on Windows. Install it separately only if needed.
+
+# Data Processing & Validation (Optional)
+pandas>=2.0.3  # Optional: for data analysis/export
+pydantic>=2.4.2  # Optional: for data validation models
+
+# API/Server (Optional)
+fastapi>=0.103.1  # Optional: for REST API endpoints
+uvicorn>=0.23.2  # Optional: for running FastAPI server
+python-multipart>=0.0.6  # Optional: required by FastAPI for file uploads
+
+# Utilities (Optional)
+python-dotenv>=1.0.0  # Optional: for loading environment variables
+python-docx>=0.8.11  # Optional: for generating Word documents
+
+# Logging (Optional)
+python-logging-loki>=0.3.1  # Optional: for centralized logging to Loki
+
+# Development & Testing
+pytest>=7.4.3
+black>=23.10.1
+flake8>=6.1.0
+mypy>=1.6.1

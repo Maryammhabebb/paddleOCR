@@ -19,3 +19,8 @@
 ocr_env/
 __pycache__/
 *.pyc
+venv/
+env/
+models/
+data/
+.venv312

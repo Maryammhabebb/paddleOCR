@@ -1,0 +1,15 @@
+{
+  "packaged_date": "2026-04-23T16:34:33.571833",
+  "python_version": "3.13.2",
+  "platform": "win32",
+  "instructions": {
+    "step1": "Copy entire deployment/ folder to target machine",
+    "step2": "No internet access required beyond this point",
+    "step3": "Run: python batch_process_adib.py"
+  },
+  "requirements": [
+    "Python 3.9 or higher",
+    "models/ directory with cached models",
+    "No internet access needed"
+  ]
+}
